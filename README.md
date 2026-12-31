@@ -1,5 +1,8 @@
 # Passport Index DB
 
+[![Test](https://github.com/ngshiheng/passportindexdb/actions/workflows/test.yml/badge.svg)](https://github.com/ngshiheng/passportindexdb/actions/workflows/test.yml)
+[![Scrape latest data](https://github.com/ngshiheng/passportindexdb/actions/workflows/scrape.yml/badge.svg)](https://github.com/ngshiheng/passportindexdb/actions/workflows/scrape.yml)
+
 Tracking historical changes in passport rankings and visa requirements.
 
 [Read more...](https://jerrynsh.com/i-built-a-visa-requirement-change-tracker-for-fun/)
